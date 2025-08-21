@@ -5,3 +5,5 @@ Here you will find all relevant modules and libraries for running calculations w
 For any questions not covered in the documentation, or for collaborations, feel free to reach out: mengxing.na@gmail.com
 
 Feel free to explore the Quick Start page! 
+
+-- the *aurelia* team
